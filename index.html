@@ -1,0 +1,172 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color Trading Landing Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0a0a0a, #1a1a1a, #2c2c2c);
+      color: #fff;
+      text-align: center;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Animated Dots Background */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: radial-gradient(rgba(0,255,150,0.3) 2px, transparent 2px);
+      background-size: 40px 40px;
+      animation: moveDots 10s linear infinite;
+      z-index: -2;
+    }
+    @keyframes moveDots {
+      from { background-position: 0 0; }
+      to { background-position: 100px -200px; }
+    }
+
+    /* Cash Falling Animation */
+    .cash {
+      position: fixed;
+      top: -50px;
+      width: 40px;
+      height: 20px;
+      background: url("https://i.postimg.cc/d1LXgVTM/DAA68172-D186-4141-B397-B8-C83495259-D.png") no-repeat center/contain;
+      animation: fall linear infinite;
+      z-index: -1;
+      opacity: 0.7;
+    }
+    @keyframes fall {
+      from { transform: translateY(-50px) rotate(0deg); }
+      to { transform: translateY(110vh) rotate(360deg); }
+    }
+
+    .profile {
+      margin-top: 30px;
+    }
+    .profile img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      box-shadow: 0 0 25px rgba(255,255,255,0.9);
+    }
+    h1 {
+      color: #ffd700;
+      margin-top: 15px;
+      text-shadow: 0 0 15px #ff0, 0 0 30px #ff9500;
+      animation: glowTitle 2s infinite alternate;
+    }
+    @keyframes glowTitle {
+      from { text-shadow: 0 0 10px #ff0; }
+      to { text-shadow: 0 0 25px #ffa500, 0 0 40px #ff0; }
+    }
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      background: linear-gradient(90deg, #007bff, #00d4ff);
+      color: #fff;
+      padding: 14px 30px;
+      margin: 15px 10px;
+      text-decoration: none;
+      border-radius: 30px;
+      font-size: 18px;
+      font-weight: bold;
+      box-shadow: 0 0 20px rgba(0, 200, 255, 0.7);
+      transition: 0.3s;
+      animation: glowButton 2s infinite alternate;
+    }
+    .btn:hover {
+      transform: scale(1.1);
+    }
+    @keyframes glowButton {
+      from { box-shadow: 0 0 10px #00d4ff, 0 0 20px #007bff; }
+      to { box-shadow: 0 0 25px #00f7ff, 0 0 40px #00bfff; }
+    }
+
+    .special {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 15px;
+      margin: 20px auto;
+      border-radius: 12px;
+      width: 90%;
+      max-width: 600px;
+      color: #0f0;
+      font-size: 16px;
+      box-shadow: 0 0 15px rgba(0, 255, 0, 0.3);
+    }
+
+    .screenshots {
+      margin-top: 20px;
+    }
+    .screenshots img {
+      width: 90%;
+      max-width: 350px;
+      border-radius: 10px;
+      border: 2px solid #fff;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+    }
+
+    footer {
+      margin-top: 30px;
+      font-size: 14px;
+      color: #aaa;
+      padding-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Cash Falling Elements -->
+  <div class="cash" style="left:5%; animation-duration:7s;"></div>
+  <div class="cash" style="left:20%; animation-duration:10s;"></div>
+  <div class="cash" style="left:40%; animation-duration:8s;"></div>
+  <div class="cash" style="left:60%; animation-duration:12s;"></div>
+  <div class="cash" style="left:80%; animation-duration:9s;"></div>
+
+  <!-- Profile Image -->
+  <div class="profile">
+    <img src="https://i.postimg.cc/cL5sS7cn/photo-6179416654644102445-x.jpg" alt="Your Photo">
+  </div>
+
+  <h1>💸 Easy Way To Earn 💸</h1>
+  <p>अगर आप भी <span style="color:#0ff;">Color Prediction</span> में अपना Career बनाना चाहते हो  
+  तो आप 100% सही जगह आए हो...!</p>
+  <p style="color:yellow;">₹500 से Recharge करें और Daily ₹4000 से ₹5000 तक कमाएँ 🚀</p>
+
+  <!-- Buttons -->
+  <a href="https://t.me/+wiICkaiBocQ1MGM1" class="btn">👉 JOIN TELEGRAM</a>
+  <a href="https://www.raja8899.me/#/register?invitationCode=8147833059" class="btn">👉 REGISTER & START EARNING</a>
+
+  <!-- Specialities -->
+  <div class="special">
+    <h2>🔥 हमारी Specialities 🔥</h2>
+    ✅ Daily 100% Prediction Guarantee <br>
+    ✅ Fast Deposit & Withdrawal (24/7 Support) <br>
+    ✅ सिर्फ ₹500 से शुरुआत <br>
+    ✅ Daily ₹4000 – ₹5000 तक कमाई <br>
+    ✅ Trusted by 10,000+ Users <br>
+  </div>
+
+  <!-- Winning Screenshot -->
+  <h2 style="color:#ff0;">📸 Recent Winner 📸</h2>
+  <div class="screenshots">
+    <img src="https://i.postimg.cc/XvddnfVX/winning1.jpg" alt="Winning Screenshot">
+  </div>
+
+  <footer>
+    Powered by Your Brand | All Rights Reserved
+  </footer>
+
+</body>
+</html>
